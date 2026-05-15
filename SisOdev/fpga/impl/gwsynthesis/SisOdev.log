@@ -1,0 +1,95 @@
+GowinSynthesis start
+Running parser ...
+Analyzing Verilog file 'C:\Users\BT\Desktop\SisOdev\fpga\src\gpio.v'
+Analyzing Verilog file 'C:\Users\BT\Desktop\SisOdev\fpga\src\memory.v'
+Analyzing Verilog file 'C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v'
+Analyzing Verilog file 'C:\Users\BT\Desktop\SisOdev\fpga\src\top.v'
+Compiling module 'top'("C:\Users\BT\Desktop\SisOdev\fpga\src\top.v":10)
+WARN  (EX3791) : Expression size 17 truncated to fit in target size 16("C:\Users\BT\Desktop\SisOdev\fpga\src\top.v":20)
+Compiling module 'picorv32(ENABLE_COUNTERS=0,ENABLE_COUNTERS64=0,CATCH_MISALIGN=0,CATCH_ILLINSN=0,STACKADDR=32'h0000_1FFC)'("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":62)
+Extracting RAM for identifier 'cpuregs'("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":204)
+WARN  (EX3827) : Synthesis - simulation differences may occur when using full_case directive("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":405)
+WARN  (EX3826) : Synthesis - simulation differences may occur when using parallel_case directive("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":1129)
+WARN  (EX3791) : Expression size 33 truncated to fit in target size 32("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":1254)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 1("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":1259)
+WARN  (EX3827) : Synthesis - simulation differences may occur when using full_case directive("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":1261)
+WARN  (EX3826) : Synthesis - simulation differences may occur when using parallel_case directive("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":1261)
+WARN  (EX3827) : Synthesis - simulation differences may occur when using full_case directive("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":1278)
+WARN  (EX3826) : Synthesis - simulation differences may occur when using parallel_case directive("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":1278)
+WARN  (EX3826) : Synthesis - simulation differences may occur when using parallel_case directive("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":1325)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 5("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":1359)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 5("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":1414)
+WARN  (EX3826) : Synthesis - simulation differences may occur when using parallel_case directive("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":1508)
+WARN  (EX3826) : Synthesis - simulation differences may occur when using parallel_case directive("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":1594)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 5("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":1743)
+WARN  (EX3826) : Synthesis - simulation differences may occur when using parallel_case directive("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":1748)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 5("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":1773)
+WARN  (EX3826) : Synthesis - simulation differences may occur when using parallel_case directive("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":1779)
+WARN  (EX3827) : Synthesis - simulation differences may occur when using full_case directive("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":1849)
+WARN  (EX3826) : Synthesis - simulation differences may occur when using parallel_case directive("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":1849)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 5("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":1854)
+WARN  (EX3827) : Synthesis - simulation differences may occur when using full_case directive("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":1857)
+WARN  (EX3826) : Synthesis - simulation differences may occur when using parallel_case directive("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":1857)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 5("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":1862)
+WARN  (EX3827) : Synthesis - simulation differences may occur when using full_case directive("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":1872)
+WARN  (EX3826) : Synthesis - simulation differences may occur when using parallel_case directive("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":1872)
+WARN  (EX3827) : Synthesis - simulation differences may occur when using full_case directive("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":1898)
+WARN  (EX3826) : Synthesis - simulation differences may occur when using parallel_case directive("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":1898)
+WARN  (EX3827) : Synthesis - simulation differences may occur when using full_case directive("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":1915)
+WARN  (EX3826) : Synthesis - simulation differences may occur when using parallel_case directive("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":1915)
+WARN  (EX3827) : Synthesis - simulation differences may occur when using full_case directive("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":1496)
+Compiling module 'memory'("C:\Users\BT\Desktop\SisOdev\fpga\src\memory.v":7)
+Extracting RAM for identifier 'mem'("C:\Users\BT\Desktop\SisOdev\fpga\src\memory.v":18)
+Compiling module 'gpio'("C:\Users\BT\Desktop\SisOdev\fpga\src\gpio.v":10)
+NOTE  (EX0101) : Current top module is "top"
+WARN  (EX0211) : The output port "pcpi_insn[31]" of module "picorv32(ENABLE_COUNTERS=0,ENABLE_COUNTERS64=0,CATCH_MISALIGN=0,CATCH_ILLINSN=0,STACKADDR=32'h0000_1FFC)" has no driver, assigning undriven bits to Z, simulation mismatch possible("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":111)
+WARN  (EX0211) : The output port "pcpi_insn[30]" of module "picorv32(ENABLE_COUNTERS=0,ENABLE_COUNTERS64=0,CATCH_MISALIGN=0,CATCH_ILLINSN=0,STACKADDR=32'h0000_1FFC)" has no driver, assigning undriven bits to Z, simulation mismatch possible("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":111)
+WARN  (EX0211) : The output port "pcpi_insn[29]" of module "picorv32(ENABLE_COUNTERS=0,ENABLE_COUNTERS64=0,CATCH_MISALIGN=0,CATCH_ILLINSN=0,STACKADDR=32'h0000_1FFC)" has no driver, assigning undriven bits to Z, simulation mismatch possible("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":111)
+WARN  (EX0211) : The output port "pcpi_insn[28]" of module "picorv32(ENABLE_COUNTERS=0,ENABLE_COUNTERS64=0,CATCH_MISALIGN=0,CATCH_ILLINSN=0,STACKADDR=32'h0000_1FFC)" has no driver, assigning undriven bits to Z, simulation mismatch possible("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":111)
+WARN  (EX0211) : The output port "pcpi_insn[27]" of module "picorv32(ENABLE_COUNTERS=0,ENABLE_COUNTERS64=0,CATCH_MISALIGN=0,CATCH_ILLINSN=0,STACKADDR=32'h0000_1FFC)" has no driver, assigning undriven bits to Z, simulation mismatch possible("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":111)
+WARN  (EX0211) : The output port "pcpi_insn[26]" of module "picorv32(ENABLE_COUNTERS=0,ENABLE_COUNTERS64=0,CATCH_MISALIGN=0,CATCH_ILLINSN=0,STACKADDR=32'h0000_1FFC)" has no driver, assigning undriven bits to Z, simulation mismatch possible("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":111)
+WARN  (EX0211) : The output port "pcpi_insn[25]" of module "picorv32(ENABLE_COUNTERS=0,ENABLE_COUNTERS64=0,CATCH_MISALIGN=0,CATCH_ILLINSN=0,STACKADDR=32'h0000_1FFC)" has no driver, assigning undriven bits to Z, simulation mismatch possible("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":111)
+WARN  (EX0211) : The output port "pcpi_insn[24]" of module "picorv32(ENABLE_COUNTERS=0,ENABLE_COUNTERS64=0,CATCH_MISALIGN=0,CATCH_ILLINSN=0,STACKADDR=32'h0000_1FFC)" has no driver, assigning undriven bits to Z, simulation mismatch possible("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":111)
+WARN  (EX0211) : The output port "pcpi_insn[23]" of module "picorv32(ENABLE_COUNTERS=0,ENABLE_COUNTERS64=0,CATCH_MISALIGN=0,CATCH_ILLINSN=0,STACKADDR=32'h0000_1FFC)" has no driver, assigning undriven bits to Z, simulation mismatch possible("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":111)
+WARN  (EX0211) : The output port "pcpi_insn[22]" of module "picorv32(ENABLE_COUNTERS=0,ENABLE_COUNTERS64=0,CATCH_MISALIGN=0,CATCH_ILLINSN=0,STACKADDR=32'h0000_1FFC)" has no driver, assigning undriven bits to Z, simulation mismatch possible("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":111)
+WARN  (EX0211) : The output port "pcpi_insn[21]" of module "picorv32(ENABLE_COUNTERS=0,ENABLE_COUNTERS64=0,CATCH_MISALIGN=0,CATCH_ILLINSN=0,STACKADDR=32'h0000_1FFC)" has no driver, assigning undriven bits to Z, simulation mismatch possible("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":111)
+WARN  (EX0211) : The output port "pcpi_insn[20]" of module "picorv32(ENABLE_COUNTERS=0,ENABLE_COUNTERS64=0,CATCH_MISALIGN=0,CATCH_ILLINSN=0,STACKADDR=32'h0000_1FFC)" has no driver, assigning undriven bits to Z, simulation mismatch possible("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":111)
+WARN  (EX0211) : The output port "pcpi_insn[19]" of module "picorv32(ENABLE_COUNTERS=0,ENABLE_COUNTERS64=0,CATCH_MISALIGN=0,CATCH_ILLINSN=0,STACKADDR=32'h0000_1FFC)" has no driver, assigning undriven bits to Z, simulation mismatch possible("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":111)
+WARN  (EX0211) : The output port "pcpi_insn[18]" of module "picorv32(ENABLE_COUNTERS=0,ENABLE_COUNTERS64=0,CATCH_MISALIGN=0,CATCH_ILLINSN=0,STACKADDR=32'h0000_1FFC)" has no driver, assigning undriven bits to Z, simulation mismatch possible("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":111)
+WARN  (EX0211) : The output port "pcpi_insn[17]" of module "picorv32(ENABLE_COUNTERS=0,ENABLE_COUNTERS64=0,CATCH_MISALIGN=0,CATCH_ILLINSN=0,STACKADDR=32'h0000_1FFC)" has no driver, assigning undriven bits to Z, simulation mismatch possible("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":111)
+WARN  (EX0211) : The output port "pcpi_insn[16]" of module "picorv32(ENABLE_COUNTERS=0,ENABLE_COUNTERS64=0,CATCH_MISALIGN=0,CATCH_ILLINSN=0,STACKADDR=32'h0000_1FFC)" has no driver, assigning undriven bits to Z, simulation mismatch possible("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":111)
+WARN  (EX0211) : The output port "pcpi_insn[15]" of module "picorv32(ENABLE_COUNTERS=0,ENABLE_COUNTERS64=0,CATCH_MISALIGN=0,CATCH_ILLINSN=0,STACKADDR=32'h0000_1FFC)" has no driver, assigning undriven bits to Z, simulation mismatch possible("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":111)
+WARN  (EX0211) : The output port "pcpi_insn[14]" of module "picorv32(ENABLE_COUNTERS=0,ENABLE_COUNTERS64=0,CATCH_MISALIGN=0,CATCH_ILLINSN=0,STACKADDR=32'h0000_1FFC)" has no driver, assigning undriven bits to Z, simulation mismatch possible("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":111)
+WARN  (EX0211) : The output port "pcpi_insn[13]" of module "picorv32(ENABLE_COUNTERS=0,ENABLE_COUNTERS64=0,CATCH_MISALIGN=0,CATCH_ILLINSN=0,STACKADDR=32'h0000_1FFC)" has no driver, assigning undriven bits to Z, simulation mismatch possible("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":111)
+WARN  (EX0211) : The output port "pcpi_insn[12]" of module "picorv32(ENABLE_COUNTERS=0,ENABLE_COUNTERS64=0,CATCH_MISALIGN=0,CATCH_ILLINSN=0,STACKADDR=32'h0000_1FFC)" has no driver, assigning undriven bits to Z, simulation mismatch possible("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":111)
+WARN  (EX0211) : The output port "pcpi_insn[11]" of module "picorv32(ENABLE_COUNTERS=0,ENABLE_COUNTERS64=0,CATCH_MISALIGN=0,CATCH_ILLINSN=0,STACKADDR=32'h0000_1FFC)" has no driver, assigning undriven bits to Z, simulation mismatch possible("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":111)
+WARN  (EX0211) : The output port "pcpi_insn[10]" of module "picorv32(ENABLE_COUNTERS=0,ENABLE_COUNTERS64=0,CATCH_MISALIGN=0,CATCH_ILLINSN=0,STACKADDR=32'h0000_1FFC)" has no driver, assigning undriven bits to Z, simulation mismatch possible("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":111)
+WARN  (EX0211) : The output port "pcpi_insn[9]" of module "picorv32(ENABLE_COUNTERS=0,ENABLE_COUNTERS64=0,CATCH_MISALIGN=0,CATCH_ILLINSN=0,STACKADDR=32'h0000_1FFC)" has no driver, assigning undriven bits to Z, simulation mismatch possible("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":111)
+WARN  (EX0211) : The output port "pcpi_insn[8]" of module "picorv32(ENABLE_COUNTERS=0,ENABLE_COUNTERS64=0,CATCH_MISALIGN=0,CATCH_ILLINSN=0,STACKADDR=32'h0000_1FFC)" has no driver, assigning undriven bits to Z, simulation mismatch possible("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":111)
+WARN  (EX0211) : The output port "pcpi_insn[7]" of module "picorv32(ENABLE_COUNTERS=0,ENABLE_COUNTERS64=0,CATCH_MISALIGN=0,CATCH_ILLINSN=0,STACKADDR=32'h0000_1FFC)" has no driver, assigning undriven bits to Z, simulation mismatch possible("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":111)
+WARN  (EX0211) : The output port "pcpi_insn[6]" of module "picorv32(ENABLE_COUNTERS=0,ENABLE_COUNTERS64=0,CATCH_MISALIGN=0,CATCH_ILLINSN=0,STACKADDR=32'h0000_1FFC)" has no driver, assigning undriven bits to Z, simulation mismatch possible("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":111)
+WARN  (EX0211) : The output port "pcpi_insn[5]" of module "picorv32(ENABLE_COUNTERS=0,ENABLE_COUNTERS64=0,CATCH_MISALIGN=0,CATCH_ILLINSN=0,STACKADDR=32'h0000_1FFC)" has no driver, assigning undriven bits to Z, simulation mismatch possible("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":111)
+WARN  (EX0211) : The output port "pcpi_insn[4]" of module "picorv32(ENABLE_COUNTERS=0,ENABLE_COUNTERS64=0,CATCH_MISALIGN=0,CATCH_ILLINSN=0,STACKADDR=32'h0000_1FFC)" has no driver, assigning undriven bits to Z, simulation mismatch possible("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":111)
+WARN  (EX0211) : The output port "pcpi_insn[3]" of module "picorv32(ENABLE_COUNTERS=0,ENABLE_COUNTERS64=0,CATCH_MISALIGN=0,CATCH_ILLINSN=0,STACKADDR=32'h0000_1FFC)" has no driver, assigning undriven bits to Z, simulation mismatch possible("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":111)
+WARN  (EX0211) : The output port "pcpi_insn[2]" of module "picorv32(ENABLE_COUNTERS=0,ENABLE_COUNTERS64=0,CATCH_MISALIGN=0,CATCH_ILLINSN=0,STACKADDR=32'h0000_1FFC)" has no driver, assigning undriven bits to Z, simulation mismatch possible("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":111)
+WARN  (EX0211) : The output port "pcpi_insn[1]" of module "picorv32(ENABLE_COUNTERS=0,ENABLE_COUNTERS64=0,CATCH_MISALIGN=0,CATCH_ILLINSN=0,STACKADDR=32'h0000_1FFC)" has no driver, assigning undriven bits to Z, simulation mismatch possible("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":111)
+WARN  (EX0211) : The output port "pcpi_insn[0]" of module "picorv32(ENABLE_COUNTERS=0,ENABLE_COUNTERS64=0,CATCH_MISALIGN=0,CATCH_ILLINSN=0,STACKADDR=32'h0000_1FFC)" has no driver, assigning undriven bits to Z, simulation mismatch possible("C:\Users\BT\Desktop\SisOdev\fpga\src\picorv32.v":111)
+[5%] Running netlist conversion ...
+Running device independent optimization ...
+[10%] Optimizing Phase 0 completed
+[15%] Optimizing Phase 1 completed
+[25%] Optimizing Phase 2 completed
+Running inference ...
+[30%] Inferring Phase 0 completed
+[40%] Inferring Phase 1 completed
+[50%] Inferring Phase 2 completed
+[55%] Inferring Phase 3 completed
+Running technical mapping ...
+[60%] Tech-Mapping Phase 0 completed
+[65%] Tech-Mapping Phase 1 completed
+[75%] Tech-Mapping Phase 2 completed
+[80%] Tech-Mapping Phase 3 completed
+[90%] Tech-Mapping Phase 4 completed
+[95%] Generate netlist file "C:\Users\BT\Desktop\SisOdev\fpga\impl\gwsynthesis\SisOdev.vg" completed
+[100%] Generate report file "C:\Users\BT\Desktop\SisOdev\fpga\impl\gwsynthesis\SisOdev_syn.rpt.html" completed
+GowinSynthesis finish

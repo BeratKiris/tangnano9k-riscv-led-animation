@@ -1,0 +1,88 @@
+[
+ {
+  "InstFile" : "C:/Users/BT/Desktop/SisOdev/fpga/src/picorv32.v",
+  "InstLine" : 2188,
+  "InstName" : "picorv32_regs",
+  "ModuleFile" : "C:/Users/BT/Desktop/SisOdev/fpga/src/picorv32.v",
+  "ModuleLine" : 2188,
+  "ModuleName" : "picorv32_regs"
+ },
+ {
+  "InstFile" : "C:/Users/BT/Desktop/SisOdev/fpga/src/picorv32.v",
+  "InstLine" : 2533,
+  "InstName" : "picorv32_axi",
+  "ModuleFile" : "C:/Users/BT/Desktop/SisOdev/fpga/src/picorv32.v",
+  "ModuleLine" : 2533,
+  "ModuleName" : "picorv32_axi",
+  "SubInsts" : [
+   {
+    "InstFile" : "C:/Users/BT/Desktop/SisOdev/fpga/src/picorv32.v",
+    "InstLine" : 2636,
+    "InstName" : "axi_adapter",
+    "ModuleFile" : "C:/Users/BT/Desktop/SisOdev/fpga/src/picorv32.v",
+    "ModuleLine" : 2748,
+    "ModuleName" : "picorv32_axi_adapter"
+   },
+   {
+    "InstFile" : "C:/Users/BT/Desktop/SisOdev/fpga/src/picorv32.v",
+    "InstLine" : 2691,
+    "InstName" : "picorv32_core",
+    "ModuleFile" : "C:/Users/BT/Desktop/SisOdev/fpga/src/picorv32.v",
+    "ModuleLine" : 62,
+    "ModuleName" : "picorv32"
+   }
+  ]
+ },
+ {
+  "InstFile" : "C:/Users/BT/Desktop/SisOdev/fpga/src/picorv32.v",
+  "InstLine" : 2832,
+  "InstName" : "picorv32_wb",
+  "ModuleFile" : "C:/Users/BT/Desktop/SisOdev/fpga/src/picorv32.v",
+  "ModuleLine" : 2832,
+  "ModuleName" : "picorv32_wb",
+  "SubInsts" : [
+   {
+    "InstFile" : "C:/Users/BT/Desktop/SisOdev/fpga/src/picorv32.v",
+    "InstLine" : 2956,
+    "InstName" : "picorv32_core",
+    "ModuleFile" : "C:/Users/BT/Desktop/SisOdev/fpga/src/picorv32.v",
+    "ModuleLine" : 62,
+    "ModuleName" : "picorv32"
+   }
+  ]
+ },
+ {
+  "InstFile" : "C:/Users/BT/Desktop/SisOdev/fpga/src/top.v",
+  "InstLine" : 10,
+  "InstName" : "top",
+  "ModuleFile" : "C:/Users/BT/Desktop/SisOdev/fpga/src/top.v",
+  "ModuleLine" : 10,
+  "ModuleName" : "top",
+  "SubInsts" : [
+   {
+    "InstFile" : "C:/Users/BT/Desktop/SisOdev/fpga/src/top.v",
+    "InstLine" : 62,
+    "InstName" : "cpu",
+    "ModuleFile" : "C:/Users/BT/Desktop/SisOdev/fpga/src/picorv32.v",
+    "ModuleLine" : 62,
+    "ModuleName" : "picorv32"
+   },
+   {
+    "InstFile" : "C:/Users/BT/Desktop/SisOdev/fpga/src/top.v",
+    "InstLine" : 98,
+    "InstName" : "bram",
+    "ModuleFile" : "C:/Users/BT/Desktop/SisOdev/fpga/src/memory.v",
+    "ModuleLine" : 7,
+    "ModuleName" : "memory"
+   },
+   {
+    "InstFile" : "C:/Users/BT/Desktop/SisOdev/fpga/src/top.v",
+    "InstLine" : 109,
+    "InstName" : "gpio_inst",
+    "ModuleFile" : "C:/Users/BT/Desktop/SisOdev/fpga/src/gpio.v",
+    "ModuleLine" : 10,
+    "ModuleName" : "gpio"
+   }
+  ]
+ }
+]

@@ -1,0 +1,75 @@
+#ifndef OPCODE_TABLE_H
+#define OPCODE_TABLE_H
+
+#include <string>
+
+struct Opcode {
+    std::string mnemonic;
+    std::string type;
+    int opcode;
+    int funct3;
+    int funct7;
+};
+
+Opcode opcode_table[] = {
+    // R-type (opcode=0x33)
+    {"ADD",  "R", 0x33, 0x0, 0x00},
+    {"SUB",  "R", 0x33, 0x0, 0x20},
+    {"SLL",  "R", 0x33, 0x1, 0x00},
+    {"SLT",  "R", 0x33, 0x2, 0x00},
+    {"SLTU", "R", 0x33, 0x3, 0x00},
+    {"XOR",  "R", 0x33, 0x4, 0x00},
+    {"SRL",  "R", 0x33, 0x5, 0x00},
+    {"SRA",  "R", 0x33, 0x5, 0x20},
+    {"OR",   "R", 0x33, 0x6, 0x00},
+    {"AND",  "R", 0x33, 0x7, 0x00},
+
+    // I-type arithmetic (opcode=0x13)
+    {"ADDI",  "I", 0x13, 0x0, 0},
+    {"SLTI",  "I", 0x13, 0x2, 0},
+    {"SLTIU", "I", 0x13, 0x3, 0},
+    {"XORI",  "I", 0x13, 0x4, 0},
+    {"ORI",   "I", 0x13, 0x6, 0},
+    {"ANDI",  "I", 0x13, 0x7, 0},
+    {"SLLI",  "I", 0x13, 0x1, 0x00},
+    {"SRLI",  "I", 0x13, 0x5, 0x00},
+    {"SRAI",  "I", 0x13, 0x5, 0x20},
+
+    // I-type load (opcode=0x03)
+    {"LB",  "I", 0x03, 0x0, 0},
+    {"LH",  "I", 0x03, 0x1, 0},
+    {"LW",  "I", 0x03, 0x2, 0},
+    {"LBU", "I", 0x03, 0x4, 0},
+    {"LHU", "I", 0x03, 0x5, 0},
+
+    // I-type JALR (opcode=0x67)
+    {"JALR", "I", 0x67, 0x0, 0},
+
+    // S-type (opcode=0x23)
+    {"SB", "S", 0x23, 0x0, 0},
+    {"SH", "S", 0x23, 0x1, 0},
+    {"SW", "S", 0x23, 0x2, 0},
+
+    // B-type (opcode=0x63)
+    {"BEQ",  "B", 0x63, 0x0, 0},
+    {"BNE",  "B", 0x63, 0x1, 0},
+    {"BLT",  "B", 0x63, 0x4, 0},
+    {"BGE",  "B", 0x63, 0x5, 0},
+    {"BLTU", "B", 0x63, 0x6, 0},
+    {"BGEU", "B", 0x63, 0x7, 0},
+
+    // U-type
+    {"LUI",   "U", 0x37, 0, 0},
+    {"AUIPC", "U", 0x17, 0, 0},
+
+    // J-type
+    {"JAL", "J", 0x6F, 0, 0},
+
+    // System (I-type, opcode=0x73)
+    {"ECALL",  "I", 0x73, 0x0, 0},
+    {"EBREAK", "I", 0x73, 0x0, 0},
+};
+
+const int OPCODE_COUNT = sizeof(opcode_table) / sizeof(Opcode);
+
+#endif

@@ -1,0 +1,29 @@
+{
+ "Device" : "GW1NR-9C",
+ "Files" : [
+  {
+   "Path" : "C:/Users/BT/Desktop/SisOdev/fpga/src/gpio.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/BT/Desktop/SisOdev/fpga/src/memory.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/BT/Desktop/SisOdev/fpga/src/picorv32.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/BT/Desktop/SisOdev/fpga/src/top.v",
+   "Type" : "verilog"
+  }
+ ],
+ "IncludePath" : [
+
+ ],
+ "LoopLimit" : 2000,
+ "ResultFile" : "C:/Users/BT/Desktop/SisOdev/fpga/impl/temp/rtl_parser.result",
+ "Top" : "top",
+ "VerilogStd" : "verilog_2001",
+ "VhdlStd" : "vhdl_93"
+}
